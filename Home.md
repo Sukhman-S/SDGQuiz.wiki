@@ -1,0 +1,11 @@
+Welcome to the SDGQuiz wiki!
+![friends-talking](https://user-images.githubusercontent.com/119446505/209576363-83a52695-81d3-4eb5-abdc-8a4564b32865.png)
+![forget](https://user-images.githubusercontent.com/119446505/209576364-4f4edf82-b349-49d4-9ffa-f42bc29df5ef.png)
+![food-waste-bin](https://user-images.githubusercontent.com/119446505/209576365-c1205ec9-2041-4724-b889-6b09a0d2d914.png)
+![fan](https://user-images.githubusercontent.com/119446505/209576366-e8df372c-0026-41bc-8387-b2e311a4d9e9.png)
+![evening](https://user-images.githubusercontent.com/119446505/209576369-2ba7a44e-ba50-4ee8-bfd9-6badb7668a31.png)
+![empty-plate](https://user-images.githubusercontent.com/119446505/209576370-4fdcc07d-23b4-46a8-8c63-2d9a00a169ca.png)
+![cold-drink](https://user-images.githubusercontent.com/119446505/209576371-8654cd38-5527-4efd-8e61-46e06e890daa.png)
+![clean-room](https://user-images.githubusercontent.com/119446505/209576372-ea13ca67-6404-473d-b797-a118f19a7b5f.png)
+![bake-treat](https://user-images.githubusercontent.com/119446505/209576374-14bb312f-02ca-471f-8eca-badf62b05d57.png)
+![air-condition](https://user-images.githubusercontent.com/119446505/209576375-ca9d5b4d-9a67-4f99-9a81-0c59e4af95bd.png)
